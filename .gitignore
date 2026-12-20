@@ -1,0 +1,11 @@
+/mibattety.exe
+/dist/
+/bin/
+/obj/
+*.pdb
+*.user
+*.tmp
+.vs/
+*.lnk
+Thumbs.db
+Desktop.ini
